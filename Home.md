@@ -4,6 +4,14 @@ A solução da Diocese de Santos será composta por um aplicativo mobile que per
 Além disso, os usuários poderão visualizar os horários das missas, que tem horários padrões para cada paróquia, e das procissão que ocorrerão futuramente,
 juntamente com as datas de cada evento. No mais, nosso público-alvo são os idosos que precisam de informações mais rápidas, organizadas e de fácil acesso para conseguir adequar a sua agenda para ir em alguma paróquia ou buscar informações.
 
+A missão desse produto é fornecer aos usuários um meio fácil de encontrar igrejas próximas com base em sua localização geográfica. O aplicativo teria como finalidade principal facilitar a busca por paróquias, fornecendo informações detalhadas sobre elas.
+
+### Benefícios do produto
+| Número de Ordem | Benefícios | Valor para o usuário |
+| :---: | :---: | :---: |
+| 1  | Facilidade para encontrar paróquias próximas | Essencial |
+| 2  | Reunir as informações em um lugar de fácil acesso | Essencial |
+
 ## Tecnologias utilizadas
 Nessa seção, apresentaremos as tecnologias utilizadas na criação do sistema e os frameworks utilizados.
 
@@ -17,5 +25,7 @@ No mais, para armazenamento de dados, utilizaremos o banco de dados MySQL, e par
 Para realização de integração de terceiros, utilizaremos a API de localização que o Google oferece, para realizarmos a geolocalização do usuário em relação às paróquias e utilizaremos a API oferecida pelo site para consumir e adicionar as informações que precisamos dentro do nosso banco de dados, para assim, criarmos nossa própria API.
 
 No mais, utilizaremos sistema de token para garantir a segurança e privacidade das informações.
+
+
 
 ## Como clonar o projeto e configurar um ambiente de desenvolvimento?
