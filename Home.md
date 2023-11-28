@@ -1,16 +1,21 @@
 # Bem-vindo ao wiki do Diocese Santos!
 A solução da Diocese de Santos será composta por um aplicativo mobile que permitirá a visualização das paróquias e facilitará a localização das mais próximas dada a localização do usuário.
+
 Além disso, os usuários poderão visualizar os horários das missas, que tem horários padrões para cada paróquia, e das procissão que ocorrerão futuramente,
 juntamente com as datas de cada evento. No mais, nosso público-alvo são os idosos que precisam de informações mais rápidas, organizadas e de fácil acesso para conseguir adequar a sua agenda para ir em alguma paróquia ou buscar informações.
 
 ## Tecnologias utilizadas
 Nessa seção, apresentaremos as tecnologias utilizadas na criação do sistema e os frameworks utilizados.
+
 Para realização do Mobile da aplicação, utilizaremos o React Native é construído com base no React, uma biblioteca JavaScript, pois queremos disponibilizar para o máximo de usuários possíveis em Android e iOS.
+
 Em relação ao Back-End da aplicação, utilizaremos a linguagem de programação Java, juntamente com seu framework Springboot, devido ao fato de ter maiores recursos no mercado e a melhor escolha para realização dessa aplicação.
+
 No mais, para armazenamento de dados, utilizaremos o banco de dados MySQL, e para manipulação de dados, utilizaremos o framework Spring Data. Pois estamos em busca de armazenar as informações da API oferecida pelo site, criando nossa própria API para o aplicativo consumir nossa API e futuramente o site. Além disso, o foco é criar nosso próprio banco de dados, juntando as informações necessárias dentro do mesmo.
 
 ### Integração de Terceiros
 Para realização de integração de terceiros, utilizaremos a API de localização que o Google oferece, para realizarmos a geolocalização do usuário em relação às paróquias e utilizaremos a API oferecida pelo site para consumir e adicionar as informações que precisamos dentro do nosso banco de dados, para assim, criarmos nossa própria API.
+
 No mais, utilizaremos sistema de token para garantir a segurança e privacidade das informações.
 
 ## Como clonar o projeto e configurar um ambiente de desenvolvimento?
