@@ -52,8 +52,7 @@ relacionados, sua prioridade, os requisitos não-funcionais atrelados, suas pré
 ### [RF-01] Consultar paróquias próximas dado sua geolocalização (Usuário)
 | Título | Explicação |
 | ---------- | --------- |
-| Descrição: | O sistema permite que o usuário consulte as paróquias próximas com base em sua localização geográfica, fornecendo informações
-sobre a distância e detalhes relevantes. |
+| Descrição: | O sistema permite que o usuário consulte as paróquias próximas com base em sua localização geográfica, fornecendo informações sobre a distância e detalhes relevantes. |
 | Ator: | Usuário |
 | Prioridade: | Essencial |
 | Requisitos Não-Funcionais Associados: | RF/LEG-01 (Segurança e Privacidade) |
