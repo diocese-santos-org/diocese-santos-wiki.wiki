@@ -4,7 +4,7 @@ Nessa página, você encontrará descrição das funcionalidades do sistema.
 ## Requisitos Funcionais
 Para facilitar a compreensão dos requisitos funcionais, foram definidos na tabela abaixo os seguintes termos que serão empregados:
 |      ID       |         Descrição dos Requisitos Funcionais          | Prioridade |
-| ------------- | ---------------------------------------------------- | ---------- | 
+| :---: | :---: | :---: | 
 |     RF-01     | Consultar paróquias próximas dado sua geolocalização | Essencial  | 
 |     RF-02     | Consultar todas as paróquias                         | Essencial  | 
 |     RF-03     | Consultar todas as informações de uma paróquia       | Essencial  | 
@@ -20,28 +20,28 @@ Os requisitos não-funcionais são uma parte importante do sistema, uma vez que 
 
 ### Requisitos de Portabilidade
 |     ID     | Descrição |
-| ---------- | --------- |
+| :---: | :---: |
 | RNF/POR-01 | O aplicativo deverá ser utilizado em qualquer dispositivo móvel. |
 
 ### Requisitos de Usabilidade
 |     ID     | Descrição |
-| ---------- | --------- |
+| :---: | :---: |
 | RNF/USA-01 | O software deverá ter uma interface amigável, permitindo aos usuários uma rápida consulta. |
 | RNF/USA-02 | O software receberá informações de formulários apenas em formato JSON. |
 
 ### Requisitos de Legais
 |     ID     | Descrição |
-| ---------- | --------- |
+| :---: | :---: |
 | RNF/LEG-01 | O software deverá seguir todas as normas e leis impostas pela LGPD. |
 
 ### Requisitos de Integração
 |     ID     | Descrição |
-| ---------- | --------- |
+| :---: | :---: |
 | RNF/INT-01 | O software deverá integrar com a aplicação em Web Service. |
 
 ### Requisitos de Implementação
 |     ID     | Descrição |
-| ---------- | --------- |
+| :---: | :---: |
 | RNF/IMP-01 | O aplicativo deverá ser codificado em React Native. |
 | RNF/IMP-02 | A API será codificada em Java com Spring Boot. |
 
@@ -51,7 +51,7 @@ relacionados, sua prioridade, os requisitos não-funcionais atrelados, suas pré
 
 ### [RF-01] Consultar paróquias próximas dado sua geolocalização (Usuário)
 | Título | Explicação |
-| ---------- | --------- |
+| ----- | ----- |
 | Descrição: | O sistema permite que o usuário consulte as paróquias próximas com base em sua localização geográfica, fornecendo informações sobre a distância e detalhes relevantes. |
 | Ator: | Usuário |
 | Prioridade: | Essencial |
@@ -62,7 +62,7 @@ relacionados, sua prioridade, os requisitos não-funcionais atrelados, suas pré
 
 ### [RF-02] Consultar todas as paróquias (Usuário)
 | Título | Explicação |
-| ---------- | --------- |
+| ----- | ----- |
 | Descrição: | O sistema permite que o usuário consulte todas as paróquias disponíveis, fornecendo informações detalhadas sobre cada uma. |
 | Ator: | Usuário |
 | Prioridade: | Essencial |
@@ -73,7 +73,7 @@ relacionados, sua prioridade, os requisitos não-funcionais atrelados, suas pré
 
 ### [RF-03] Consultar todas as informações de uma paróquia (Usuário)
 | Título | Explicação |
-| ---------- | --------- |
+| ----- | ----- |
 | Descrição: | O sistema permite que o usuário consulte todas as informações detalhadas de uma paróquia específica.  |
 | Ator: | Usuário |
 | Prioridade: | Essencial |
