@@ -11,7 +11,9 @@ Com um banco de dados relacional para armazenar informações estruturadas, ser�
 
 ### Acesso a Dados
 Será utilizado uma camada de acesso a dados (Data Access Layer) para interagir com o banco de dados. Juntamente com a API, irá permita consultar e atualizar as informações das paróquias, eventos religiosos e procissões.
+
 No mais, implementaremos mecanismos de autenticação e autorização para garantir que apenas usuários autorizados acessem os dados. Com um mecanismo para consumir periodicamente a API de informações de paróquias e atualizar o banco de dados com os dados mais recentes.
+
 Implementando caching para otimizar o desempenho e reduzir a carga na API externa.
 
 ### Segurança e Privacidade
