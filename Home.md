@@ -21,11 +21,11 @@ Em relação ao Back-End da aplicação, utilizaremos a linguagem de programaç�
 
 No mais, para armazenamento de dados, utilizaremos o banco de dados MySQL, e para manipulação de dados, utilizaremos o framework Spring Data. Pois estamos em busca de armazenar as informações da API oferecida pelo site, criando nossa própria API para o aplicativo consumir nossa API e futuramente o site. Além disso, o foco é criar nosso próprio banco de dados, juntando as informações necessárias dentro do mesmo.
 
+Além disso, utilizamos Docker para simular um banco de dados.
+
 ### Integração de Terceiros
 Para realização de integração de terceiros, utilizaremos a API de localização que o Google oferece, para realizarmos a geolocalização do usuário em relação às paróquias e utilizaremos a API oferecida pelo site para consumir e adicionar as informações que precisamos dentro do nosso banco de dados, para assim, criarmos nossa própria API.
 
 No mais, utilizaremos sistema de token para garantir a segurança e privacidade das informações.
-
-
 
 ## Como clonar o projeto e configurar um ambiente de desenvolvimento?
