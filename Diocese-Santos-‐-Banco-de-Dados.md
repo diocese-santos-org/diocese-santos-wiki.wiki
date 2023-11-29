@@ -1,7 +1,7 @@
 # Modelo Banco de Dados
 Nessa seção, mostraremos o modelo de banco de dados definido e estruturado do sistema, apresentando seus devidos relacionamentos com as tabelas.
 
-![Modelagem Banco de Dados Diocese](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/img/modelagem_bd.png)
+![Modelagem Banco de Dados Diocese](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/img/bd_diagram.png)
 
 ## Requisitos de Armazenamento e Acesso a Dados
 Segue abaixo os requisitos de armazenamento e acesso aos dados do aplicativo:
