@@ -175,3 +175,27 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Pré requisito: | Ter acesso ao app |
 | Passo-a-passo: | 1. Dado que eu esteja na tela Avisos; 2. Quando possuir mais de 1 aviso |
 | Resultado Esperado: | Então valido a ordenação dos eventos por id |
+
+
+## Testes em iOS
+
+### Tela Principal
+| Teste: | Validar botão de Mapa com sucesso |
+| ----- | ----- |
+| Status: | Validado com sucesso! |
+| Evidência: | [Tela Principal - Mapa](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/01_tela_principal/tela_principal_mapa.mp4) |
+
+| Teste: | Validar botão de Paróquias com sucesso |
+| ----- | ----- |
+| Status: | Validado com sucesso! |
+| Evidência: | [Tela Principal - Paróquias](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/01_tela_principal/tela_principal_paroquias.mp4) |
+
+| Teste: | Validar botão de Eventos com sucesso |
+| ----- | ----- |
+| Status: | Validado com sucesso! |
+| Evidência: | [Tela Principal - Eventos](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/01_tela_principal/tela_principal_eventos.mp4) |
+
+| Teste: | Validar botão de Avisos com sucesso |
+| ----- | ----- |
+| Status: | Validado com sucesso! |
+| Evidência: | [Tela Principal - Avisos](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/01_tela_principal/tela_principal_avisos.mp4) |
