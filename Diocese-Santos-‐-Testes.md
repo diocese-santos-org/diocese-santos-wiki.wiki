@@ -272,6 +272,11 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Status: | **BUG encontrado!** |
 | Evidência: | [BUG - Tela Paróquias - Informações](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/defeitos/android_info_paroquia_erro.mp4) |
 
+| Teste: | Validar que ao clicar na paróquia exibirá as informações com sucesso |
+| ----- | ----- |
+| Status: | **Reteste efetuado!** |
+| Evidência: | [Reteste - Tela Paróquias - Informações](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/android/04_paroquias/02_info_paroquia.mp4) |
+
 | Teste: | Validar botão de facebook com sucesso |
 | ----- | ----- |
 | Status: | Validado com sucesso! |
@@ -396,6 +401,11 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | ----- | ----- |
 | Status: | **BUG encontrado!** |
 | Evidência: | [BUG - Tela Paróquias - Informações](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/defeitos/ios_info_paroquia_erro.mp4) |
+
+| Teste: | Validar que ao clicar na paróquia exibirá as informações com sucesso |
+| ----- | ----- |
+| Status: | **Reteste efetuado!** |
+| Evidência: | [Reteste - Tela Paróquias - Informações](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/04_paroquias/02_info_paroquia.mp4) |
 
 | Teste: | Validar botão de facebook com sucesso |
 | ----- | ----- |
