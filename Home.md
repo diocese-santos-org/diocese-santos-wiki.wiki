@@ -29,3 +29,5 @@ Para realização de integração de terceiros, utilizaremos a API de localizaç
 No mais, utilizaremos sistema de token para garantir a segurança e privacidade das informações.
 
 ## Como clonar o projeto e configurar um ambiente de desenvolvimento?
+Como fazer no backend primeiro
+Como fazer no frontend dps
