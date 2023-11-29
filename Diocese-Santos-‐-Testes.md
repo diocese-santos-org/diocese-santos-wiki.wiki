@@ -199,3 +199,6 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | ----- | ----- |
 | Status: | Validado com sucesso! |
 | Evidência: | [Tela Principal - Avisos](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/01_tela_principal/tela_principal_avisos.mp4) |
+
+
+### Geral
