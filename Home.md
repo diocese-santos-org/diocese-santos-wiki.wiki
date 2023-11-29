@@ -43,6 +43,136 @@ Para realização de integração de terceiros, utilizaremos a API de localizaç
 
 No mais, utilizaremos sistema de token para garantir a segurança e privacidade das informações.
 
-## Como clonar o projeto e configurar um ambiente de desenvolvimento?
-Como fazer no backend primeiro
-Como fazer no frontend dps
+# Como clonar o projeto e configurar um ambiente de desenvolvimento?
+
+## Back-End
+
+### Pré requisitos
+- [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
+- Maven (vem junto ao projeto)
+- [Docker](https://www.docker.com/products/docker-desktop/)
+- [Intellij IDEA (facilita para rodar)](https://www.jetbrains.com/idea/download/?section=windows)
+- [Git](https://git-scm.com/downloads)
+
+### Execução local subindo o banco
+
+1. Já com git instalado, clone este repositório para o seu ambiente de desenvolvimento.
+
+```bash
+git clone https://github.com/diocese-santos-org/diocese-santos-backend.git
+```
+
+2. Abra seu docker
+
+3. Navegue até o diretório clonado:
+
+```bash
+cd nome_do_diretório 
+```
+
+4. Execute o script .sh:
+
+```bash
+   sh script-banco.sh
+```
+
+5. Levantar a aplicação
+```bash
+./mvnw spring-boot:run
+```
+
+### Uso
+
+O backend estará acessível em: `http://localhost:8080 = {urlLocal}`. 
+
+Caso queira mudar a porta, modificar a server.port=8080 para a porta deseada
+
+
+#### Token
+Token para acessar esta disponivel para ser gerado na url:`{urlLocal}/token`
+
+#### Documentação: 
+Acesse `{urlLocal}/swagger-ui.html` para ver todos os endpoints da aplicação e lembre-se de utilizar a autenticação Bearer
+
+#### Collection
+A [collection]( ./collection) do insomnia foi exportada para esta pasta.
+
+
+As urls estão com Enviroments, para adcionar basta colar esse json: 
+
+```bash
+{
+	"url": "http://localhost:",
+	"porta": "8080"
+}
+```
+
+## Front-End
+
+### Pré-requisitos
+
+Certifique-se de ter os seguintes itens abaixos estão instalados em sua máquina:
+
+- [Node.js](https://nodejs.org/)
+- [Git](https://git-scm.com/downloads)
+
+### Instalação
+
+1. Primeiro, instale o [Git](https://git-scm.com/downloads) e o [Node.js](https://nodejs.org/en/download/) em seu computador.
+
+
+2. Clone este repositório.
+   ```bash
+   git clone https://github.com/diocese-santos-org/diocese-santos-front.git
+    ```
+
+3. Navegue até o diretório do projeto e instale as dependências com o comando:
+    ```bash
+    npm install
+    ```
+
+4. Crie um arquivo **.env.local** usando como exemplo o [.env.example](./.env.example) com as informações especificadas nele.
+
+
+5. Usar o backend, existem 2 (duas) opções:
+    #### 1 - Baixar o NGROK extrair e rodar o app gerado.
+	>Com o terminal do aplicativo rodando, digitar o comando: 
+	> ```
+ 	> ngrok.exe http 8080
+ 	> ```
+   	> Após isso, copiar o ip gerado, exemplo:  https://ebfd-2804-431-cfe9-48ed-3d45-c9d5-9851-4cec.ngrok.io
+   	> 	
+	> e colar na variavel do arquivo .env.local: EXPO_PUBLIC_API_URL
+   
+    #### 2 - Utilizar localhost.run
+	>Com o terminal do aplicativo rodando, abra outro terminal e digite o comando: 
+	> ```
+ 	> ssh -R 80:localhost:8080 nokey@localhost.run
+ 	> ```
+   	> Após isso, copiar o ip gerado, exemplo: https://ea28d87c2470dd.lhr.life
+   	> 	
+	> e colar na variavel do arquivo .env.local: EXPO_PUBLIC_API_URL 
+
+Nota: a diferença entre as opções seria que o NGROK dura entorno de 2 horas o servidor. Já o localhost.run, por ser algo online, dura entorno de 30 minutos.
+
+
+
+### Uso
+
+1. Inicie o servidor de desenvolvimento do Expo com o comando: 
+    ```
+    npx expo start
+    ```
+2. Faça download na Play Store ou App Store em seu celular do aplicativo **Expo GO**.
+
+3. Escanear o QR Code que aparecer usando um celular que tenha o **Expo GO** instalado.
+
+4. Aguarde ser buildado por completo o aplicativo.
+
+5. Caso necessário, com o terminal aberto, utilize o comando para recarregar o aplicativo clicando na tecla:
+   ```
+   r
+   ```
+
+    E para visualizar as requisições, abrir: http://localhost:4040
+6. Agora você pode utilizar a Diocese Santos!
