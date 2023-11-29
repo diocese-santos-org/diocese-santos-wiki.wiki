@@ -12,6 +12,21 @@ A missão desse produto é fornecer aos usuários um meio fácil de encontrar ig
 | 1  | Facilidade para encontrar paróquias próximas | Essencial |
 | 2  | Reunir as informações em um lugar de fácil acesso | Essencial |
 
+# Link Importantes
+- ORG do projeto: [Diocese Santos - ORG](https://github.com/diocese-santos-org)
+- Front-End do projeto: [Diocese Santos - Front-End](https://github.com/diocese-santos-org/diocese-santos-front)
+- Back-End do projeto: [Diocese Santos - Back-End](https://github.com/diocese-santos-org/diocese-santos-backend)
+
+## Integrantes
+> - Carlos Eduardo Lorenzetti Júnior
+> - Elián Roventini de Andrade - [Linkedin - Elián Andrade](https://www.linkedin.com/in/elianroventini/)
+> - Gabriel Souza Recouso - [Linkedin - Gabriel Recouso](https://www.linkedin.com/in/gabrielrecouso/)
+> - Gustavo Lino Barbosa - [Linkedin - Gustavo Barbosa](https://www.linkedin.com/in/gustavobarb/)
+> - Lara Iasmine Pedroso Fabiano - [Linkedin - Lara Iasmine](https://www.linkedin.com/in/lara-iasmine-fabiano/)
+> - Leonardo Ribeiro Blume - [Linkedin - Leonardo Blume](https://www.linkedin.com/in/leonardo-blume-5484311b5/)
+> - Matheus La Scala Candido da Costa - [Linkedin - Matheus La Scala](https://www.linkedin.com/in/matheus-la-scala-1a1b091b0/)
+> - Tiago Samuel Sousa dos Santos - [Linkedin - Tiago Samuel](https://www.linkedin.com/in/tiagosts99)
+
 ## Tecnologias utilizadas
 Nessa seção, apresentaremos as tecnologias utilizadas na criação do sistema e os frameworks utilizados.
 
