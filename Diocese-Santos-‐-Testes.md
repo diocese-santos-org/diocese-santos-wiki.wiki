@@ -223,7 +223,7 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Status: | Validado com sucesso! |
 | Evidência: | [Tela Principal - Avisos](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/android/02_geral/toolbar.mp4) |
 
-## Mapa
+### Mapa
 
 | Teste: | Validar que as paróquias aparecem no mapa com sucesso |
 | ----- | ----- |
@@ -260,7 +260,7 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Status: | Validado com sucesso! |
 | Evidência: | [Tela Mapas - Visualização](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/android/03_mapa/07_visualizacao_mapa.mp4) |
 
-## Paróquias
+### Paróquias
 
 | Teste: | Validar que paróquia está sendo apresentada com sucesso |
 | ----- | ----- |
@@ -277,7 +277,7 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Status: | Validado com sucesso! |
 | Evidência: | [Tela Paróquias - Facebook](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/android/04_paroquias/03_botao_facebook.mp4) |
 
-## Eventos
+### Eventos
 
 | Teste: | Validar que as informações do evento específico estão sendo apresentadas com sucesso |
 | ----- | ----- |
@@ -289,7 +289,7 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Status: | Validado com sucesso! |
 | Evidência: | [Tela Eventos - Ordenação Hora e data](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/android/05_eventos/01_eventos.mp4) |
 
-## Avisos
+### Avisos
 
 | Teste: | Validar que as informações do aviso específico estão sendo apresentadas com sucesso |
 | ----- | ----- |
@@ -348,7 +348,7 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Status: | Validado com sucesso! |
 | Evidência: | [Tela Principal - Avisos](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/02_geral/toolbar.mp4) |
 
-## Mapa
+### Mapa
 
 | Teste: | Validar que as paróquias aparecem no mapa com sucesso |
 | ----- | ----- |
@@ -385,7 +385,7 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Status: | Validado com sucesso! |
 | Evidência: | [Tela Mapas - Visualização](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/03_mapa/07_visualizacao_mapa.mp4) |
 
-## Paróquias
+### Paróquias
 
 | Teste: | Validar que paróquia está sendo apresentada com sucesso |
 | ----- | ----- |
@@ -402,7 +402,7 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Status: | Validado com sucesso! |
 | Evidência: | [Tela Paróquias - Facebook](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/04_paroquias/03_botao_facebook.mp4) |
 
-## Eventos
+### Eventos
 
 | Teste: | Validar que as informações do evento específico estão sendo apresentadas com sucesso |
 | ----- | ----- |
@@ -414,7 +414,7 @@ Ele geralmente consiste numa modelagem detalhada do fluxo de trabalho durante o 
 | Status: | Validado com sucesso! |
 | Evidência: | [Tela Eventos - Ordenação Hora e data](https://github.com/diocese-santos-org/diocese-santos-wiki/blob/main/testes/ios/05_eventos/01_eventos.mp4) |
 
-## Avisos
+### Avisos
 
 | Teste: | Validar que as informações do aviso específico estão sendo apresentadas com sucesso |
 | ----- | ----- |
