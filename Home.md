@@ -155,7 +155,7 @@ Certifique-se de ter os seguintes itens abaixos estão instalados em sua máquin
 	> e colar na variável do arquivo .env.local: EXPO_PUBLIC_API_URL 
 	> Com a token gerada na url:`{urlLocal}/token` cole na variável do arquivo .env.local: EXPO_PUBLIC_API_TOKEN
 
-Nota: a diferença entre as opções seria que o NGROK dura cerca de 2 horas o servidor. Já o localhost.run, por ser algo online, dura cerca de 30 minutos.
+Nota: a diferença entre as opções seria que o NGROK dura cerca de 2 horas o servidor. Já o localhost.run, por ser online, dura cerca de 30 minutos.
 
 
 
