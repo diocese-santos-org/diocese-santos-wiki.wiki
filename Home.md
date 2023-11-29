@@ -89,7 +89,7 @@ Caso queira mudar a porta, modificar a server.port=8080 para a porta deseada
 
 
 #### Token
-Token para acessar esta disponivel para ser gerado na url:`{urlLocal}/token`
+Token para acessar esta disponível para ser gerado na url:`{urlLocal}/token`
 
 #### Documentação: 
 Acesse `{urlLocal}/swagger-ui.html` para ver todos os endpoints da aplicação e lembre-se de utilizar a autenticação Bearer
@@ -142,7 +142,8 @@ Certifique-se de ter os seguintes itens abaixos estão instalados em sua máquin
  	> ```
    	> Após isso, copiar o ip gerado, exemplo:  https://ebfd-2804-431-cfe9-48ed-3d45-c9d5-9851-4cec.ngrok.io
    	> 	
-	> e colar na variavel do arquivo .env.local: EXPO_PUBLIC_API_URL
+	> e colar na variável do arquivo .env.local: EXPO_PUBLIC_API_URL
+	> Com a token gerada na url:`{urlLocal}/token` cole na variável do arquivo .env.local: EXPO_PUBLIC_API_TOKEN
    
     #### 2 - Utilizar localhost.run
 	>Com o terminal do aplicativo rodando, abra outro terminal e digite o comando: 
@@ -151,9 +152,10 @@ Certifique-se de ter os seguintes itens abaixos estão instalados em sua máquin
  	> ```
    	> Após isso, copiar o ip gerado, exemplo: https://ea28d87c2470dd.lhr.life
    	> 	
-	> e colar na variavel do arquivo .env.local: EXPO_PUBLIC_API_URL 
+	> e colar na variável do arquivo .env.local: EXPO_PUBLIC_API_URL 
+	> Com a token gerada na url:`{urlLocal}/token` cole na variável do arquivo .env.local: EXPO_PUBLIC_API_TOKEN
 
-Nota: a diferença entre as opções seria que o NGROK dura entorno de 2 horas o servidor. Já o localhost.run, por ser algo online, dura entorno de 30 minutos.
+Nota: a diferença entre as opções seria que o NGROK dura cerca de 2 horas o servidor. Já o localhost.run, por ser algo online, dura cerca de 30 minutos.
 
 
 
